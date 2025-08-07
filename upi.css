@@ -1,0 +1,22 @@
+body {
+    background: linear-gradient(to right, #dbeafe, #f0f9ff);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.card {
+    border: none;
+}
+
+.card-header {
+    background: linear-gradient(45deg, #007bff, #00bfff);
+}
+
+.btn-success {
+    background-color: #198754;
+    border: none;
+    transition: background-color 0.3s ease;
+}
+
+.btn-success:hover {
+    background-color: #157347;
+}

@@ -1,0 +1,475 @@
+        <html lang="en">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <link rel="stylesheet" href="Contact.css">
+            <link rel="stylesheet" href="./font-awesome-4.7.0font-awesome.min.css">
+            <title>About us</title>
+           
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Payment Section</title>
+  <link rel="stylesheet" href="bootstrap-5.0.0-alpha-1.min.css">
+        <link rel="stylesheet" href="LineIcons.2.0.css">
+		<link rel="stylesheet" href="animate.css">
+		<link rel="stylesheet" href="main.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/distbootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #fff;
+      margin: 0;
+          }
+
+    .payment-section {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 50px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .payment-image img {
+      max-width: 100%;
+      width: 400px;
+    }
+
+    .payment-form-box {
+      background-color: #f4f6ff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+      width: 100%;
+      max-width: 400px;
+      margin-left: 200px;
+    }
+
+    .payment-form-box h4 {
+      font-weight: 600;
+      margin-bottom: 25px;
+      color: #000933;
+    }
+
+    .payment-form-box input {
+      border-radius: 8px;
+      padding: 12px 15px;
+      border: 1px solid #ccc;
+      margin-bottom: 15px;
+      width: 100%;
+      outline: none;
+    }
+
+    .btn-pay {
+      width: 100%;
+      background: linear-gradient(to right, #6a11cb, #2575fc);
+      color: white;
+      border: none;
+      padding: 12px;
+      font-weight: 600;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+
+    .btn-pay:hover {
+      background: linear-gradient(to right, #5a0ecb, #1f65f9);
+    }
+
+    .payment-header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .payment-header span {
+      background: #ede8ff;
+      color: #7b3eff;
+      padding: 8px 18px;
+      font-size: 14px;
+      font-weight: 500;
+      border-radius: 50px;
+      display: inline-block;
+    }
+
+    @media (max-width: 768px) {
+      .payment-section {
+        flex-direction: column;
+      }
+    }
+    .div1{
+        margin-top:70px;
+    }
+  </style>
+</head>
+<body>
+   <div class="div1" style="background-image: url(/hero-bg1.png?>);">
+                <img class="img1" src="elements5.png">
+                <img class="img2" src="elements4.png">
+                <!-- <img class="img3" src="/elements16.png"> -->
+                <div class="div1_1">
+                    <div> <h1>Payment</h1></div>
+                    <div><h2><B>Home > Online Payment  </B></h2></div>
+                </div>
+                <div class="div1_2 img">
+                    <img src="pay.png">
+                </div>
+            </div>
+
+  <div class="payment-header mt-4 ">
+    <span><i class="bi bi-credit-card"></i> PAYMENT HERE...</span>
+  </div>
+
+  <section class="payment-section">
+    <!-- Left Image -->
+    <div class="payment-image">
+      <img src="contact.png" alt="Payment illustration">
+    </div>
+
+    <!-- Right Form -->
+    <div class="payment-form-box mt-2">
+      <h4>Payment Now</h4>
+      <form>
+        <input type="text" placeholder="Full Name*" required>
+        <input type="tel" placeholder="Phone Number*" required>
+        <input type="email" placeholder="Email Address*" required>
+        <input type="number" placeholder="Amount*" required>
+        <button type="submit" class="btn-pay">Get Payment Now <i class="bi bi-arrow-up-right"></i></button>
+      </form>
+    </div>
+  </section>
+      
+<div> 
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Animated Pricing Plans</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/distbootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0all.min.css" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right bottom, #f4f4ff, #e8e8ff);
+      padding: 40px 10px;
+    }
+
+    .pricing-section {
+      text-align: center;
+    }
+
+    .card-wrapper {
+      position: relative;
+      margin-top: 60px;
+      opacity: 0;
+      transform: translateY(40px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+
+    .card-wrapper.animate {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .price-hex {
+      position: absolute;
+      top: -35px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 120px;
+      height: 70px;
+      color: white;
+      font-weight: bold;
+      font-size: 18px;
+      clip-path: polygon(50% 0%, 93% 25%, 93% 75%, 50% 100%, 7% 75%, 7% 25%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+      z-index: 2;
+    }
+
+    .price-basic { background-color: #17a2b8; }
+    .price-pro { background-color: #fd7e14; }
+    .price-premium { background-color: #dc3545; }
+
+    .plan-card {
+      border: none;
+      border-radius: 16px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      transition: transform 0.3s ease;
+      padding: 40px 25px 30px;
+    }
+
+    .plan-card:hover {
+      transform: translateY(-8px);
+    }
+
+    .plan-title {
+      font-size: 1.4rem;
+      font-weight: 600;
+      margin-top: 5px;
+    }
+
+    .plan-subtitle {
+      font-size: 0.95rem;
+      font-weight: 500;
+      margin-bottom: 0.5rem;
+    }
+
+    .bg-gradient-pro {
+      background: linear-gradient(135deg, #6f42c1, #9b59b6);
+      color: white;
+    }
+
+    .bg-white .plan-subtitle,
+    .bg-white .plan-title,
+    .bg-white .plan-features li {
+      color: #333;
+    }
+
+    .plan-features {
+      list-style: none;
+      padding: 0;
+      margin-top: 20px;
+      text-align: left;
+    }
+
+    .plan-features li {
+      padding: 8px 0;
+      color: inherit;
+    }
+
+    .plan-features li::before {
+      content: "\f00c";
+      font-family: "Font Awesome 6 Free";
+      font-weight: 900;
+      margin-right: 10px;
+      color: #007bff;
+    }
+
+    .bg-gradient-pro .plan-features li::before {
+      color: #fff;
+    }
+
+    .plan-btn {
+      margin-top: 20px;
+      padding: 10px 20px;
+      border-radius: 30px;
+      background-color: #0056ff;
+      color: white;
+      border: none;
+      font-weight: 500;
+      transition: background-color 0.3s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .plan-btn:hover {
+      background-color: #003eb3;
+    }
+
+    .plan-btn i {
+      transition: transform 0.3s ease;
+    }
+
+    .plan-btn:hover i {
+      transform: translateY(2px);
+    }
+
+    .bg-gradient-pro .plan-btn {
+      background-color: #fff;
+      color: #6f42c1;
+      font-weight: bold;
+    }
+
+    .bg-gradient-pro .plan-btn:hover {
+      background-color: #f8f9fa;
+    }
+  </style>
+</head>
+<body>
+  <section class="pricing-section mb-5 pb-5 mt-5 pt-5">
+    <h6 class="text-primary mb-2">💡 PRICING PLAN</h6>
+    <h2 class="fw-bold mb-5">Find The Perfect Plan For Your Business</h2>
+
+    <div class="container">
+      <div class="row g-4 justify-content-center">
+        <!-- Basic Plan -->
+        <div class="col-md-4">
+          <div class="card-wrapper">
+            <div class="price-hex price-premium">₹400/-</div>
+            <div class="plan-card bg-white text-center">
+              <p class="plan-subtitle">Basic Packages</p>
+              <h3 class="plan-title">Basic Plan</h3>
+              <ul class="plan-features">
+                <li>Completely Automated</li>
+                <li>Trades Indices</li>
+                <li> Total-650₹</li>
+                <li>50₹/daily</li>
+                <li>13 days</li>
+              </ul>
+              <a href="upi.html"><button class="plan-btn">Pay Now <i class="fas fa-arrow-down"></i></button></a>
+            </div>
+          </div>
+        </div>
+      
+
+        <!-- Pro Plan -->
+        <div class="col-md-4">
+          <div class="card-wrapper">
+            <div class="price-hex price-premium">₹700/-</div>
+            <div class="plan-card bg-white text-center">
+              <p class="plan-subtitle">Pro Packages</p>
+              <h3 class="plan-title">Pro Plan</h3>
+              <ul class="plan-features">
+                <li>Completely Automated</li>
+                <li>Trades Indices</li>
+                <li> Total-₹1200</li>
+                <li>80₹/daily</li>
+                <li>15 days</li>
+              </ul>
+              <a href="upi.html"><button class="plan-btn">Pay Now <i class="fas fa-arrow-down"></i></button></a>
+            </div>
+          </div>
+        </div>
+      
+
+        <!-- Premium Plan -->
+        <div class="col-md-4">
+          <div class="card-wrapper">
+            <div class="price-hex price-premium">₹1000/-</div>
+            <div class="plan-card bg-white text-center">
+              <p class="plan-subtitle">Premium Packages</p>
+              <h3 class="plan-title">Premium Plan</h3>
+              <ul class="plan-features">
+                <li>Completely Automated</li>
+                <li>Trades Indices</li>
+                <li> Total-2240₹</li>
+                <li>80₹/daily</li>
+                <li>28 days</li>
+              </ul>
+              <a href="upi.html"><button class="plan-btn">Pay Now <i class="fas fa-arrow-down"></i></button></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JavaScript to trigger animation on scroll -->
+ <script>
+  const animationObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('animate');
+      } else {
+        entry.target.classList.remove('animate'); // Re-animate on every scroll
+      }
+    });
+  }, {
+    threshold: 0.2
+  });
+
+  document.querySelectorAll('.card-wrapper').forEach(card => {
+    animationObserver.observe(card);
+  });
+</script>
+</body>
+</html>
+
+<footer class="footer pt-100 img-bg" style="background-image: url(common-bg.jpg)">
+            <div class="container">
+                <div class="row">
+                    <div class="col-xl-4 col-lg-4 col-md-6">
+                        <div class="footer-widget mb-60 wow fadeInLeft" data-wow-delay=".2s">
+                            <a href="index.html" class="logo mb-40"><img src="logo.svg" alt=""></a>
+                            <p class="mb-30">Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed dianonumy eirmod tempor invidunt ut labore.</p>
+                            <div class="footer-social-links">
+                                <ul>
+                                    <li><a href="#"><i class="lni lni-facebook-filled"></i></a></li>
+                                    <li><a href="#"><i class="lni lni-twitter-filled"></i></a></li>
+                                    <li><a href="#"><i class="lni lni-linkedin-original"></i></a></li>
+                                    <li><a href="#"><i class="lni lni-instagram-original"></i></a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-2 col-lg-2 col-md-6">
+                        <div class="footer-widget mb-60 wow fadeInUp" data-wow-delay=".4s">
+                            <h4>Company</h4>
+                            <ul class="footer-links">
+                                <li>
+                                    <a href="javascript:void(0)">Home</a>
+                                </li>
+                                <li>
+                                    <a href="javascript:void(0)">About</a>
+                                </li>
+                                <li>
+                                    <a href="javascript:void(0)">Service</a>
+                                </li>
+                                <li>
+                                    <a href="javascript:void(0)">Team</a>
+                                </li>
+                                <li>
+                                    <a href="javascript:void(0)">Contact</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-3 col-md-6">
+                        <div class="footer-widget mb-60 wow fadeInUp" data-wow-delay=".6s">
+                            <h4>Resource</h4>
+                            <ul class="footer-links">
+                                <li>
+                                    <a href="javascript:void(0)">Documentation</a>
+                                </li>
+                                <li>
+                                    <a href="javascript:void(0)">IOS & Android Apps</a>
+                                </li>
+                                <li>
+                                    <a href="javascript:void(0)">Privacy Policy</a>
+                                </li>
+                                <li>
+                                    <a href="javascript:void(0)">Support Forum</a>
+                                </li>
+                                <li>
+                                    <a href="javascript:void(0)">Terms Conditions</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-3 col-md-6">
+                        <div class="footer-widget mb-60 wow fadeInRight" data-wow-delay=".8s">
+                            <h4>Resource</h4>
+                            <ul>
+                                <li class="mb-30">
+                                    <p>Company No: C5B345 <br>
+                                        Bcrypto GROUP LTD.</p>
+                                </li>
+                                <li>
+                                    <p>Address: M-321 tilak nagar, Kanadia road  <br> Indore, MP 452015</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="copyright-area">
+                    
+                </div>
+            </div>
+        </footer>
+        
+      </div>
+</body>
+</html>
+
+            
+      
+    </body>
+    </html>
